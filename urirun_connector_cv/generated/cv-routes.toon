@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=CV_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[3]{id,uri,source_kind,effects}:
+  cv://host/doctor/query/report,cv://host/doctor/query/report,connector,read
+  cv://host/document/query/parse,cv://host/document/query/parse,connector,read
+  cv://host/folder/query/batch,cv://host/folder/query/batch,connector,read

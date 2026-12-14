@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:0f6be0ffe8378cf3da441be82e555fdb39fe7df62df38e17a3c00c0f01da3693",
+      "effects": [
+        "read"
+      ],
+      "id": "cv://host/doctor/query/report",
+      "scheme": "cv",
+      "source_id": "CV_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_cv/connector.manifest.json",
+      "uri": "cv://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:0f6be0ffe8378cf3da441be82e555fdb39fe7df62df38e17a3c00c0f01da3693",
+      "effects": [
+        "read"
+      ],
+      "id": "cv://host/document/query/parse",
+      "scheme": "cv",
+      "source_id": "CV_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_cv/connector.manifest.json",
+      "uri": "cv://host/document/query/parse"
+    },
+    {
+      "content_sha256": "sha256:0f6be0ffe8378cf3da441be82e555fdb39fe7df62df38e17a3c00c0f01da3693",
+      "effects": [
+        "read"
+      ],
+      "id": "cv://host/folder/query/batch",
+      "scheme": "cv",
+      "source_id": "CV_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_cv/connector.manifest.json",
+      "uri": "cv://host/folder/query/batch"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CV_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_cv/connector.registry.policy",
+  "spec_sha256": "sha256:988a5eb61bbf6764415fe2ce009532409f757448ce4a1b92d60b65e8fd2838ad",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
